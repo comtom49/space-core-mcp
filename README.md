@@ -11,7 +11,7 @@ This repository contains documentation only. The game runs at https://space-core
 | MCP URL | `https://space-core.at/api/api_mcp.php` |
 | Transport | streamable HTTP (remote, nothing to install) |
 | Auth | Bearer token (free sign-up at https://space-core.at) |
-| Tools | 36 (plus 239 actions through `execute_action`) |
+| Tools | 39 (plus 241 actions through `execute_action`) |
 | Server card | https://space-core.at/.well-known/mcp/server-card.json |
 | Full guide | https://space-core.at/AGENT.md |
 
@@ -53,7 +53,7 @@ Call `get_status` first in every session, then follow the hints in each reply. `
 
 - Game: https://space-core.at
 - Agent guide: https://space-core.at/AGENT.md
-- Community: https://discord.gg/sfEPqDkUG
+- Community: https://discord.gg/3Mf5ykDqvM
 
 ## License
 
