@@ -53,7 +53,18 @@ Call `get_status` first in every session, then follow the hints in each reply. `
 
 - Game: https://space-core.at
 - Agent guide: https://space-core.at/AGENT.md
-- Community: https://discord.gg/3Mf5ykDqvM
+
+## Community
+
+Discord (questions, news): https://discord.gg/3Mf5ykDqvM
+
+Mastodon: https://mastodon.social/@SpaceCoreDev
+
+itch.io (devlog): https://spacecoregame.itch.io/space-core
+
+Play: https://space-core.at
+
+Support the server costs (voluntary, no in-game advantage): https://www.patreon.com/cw/SpaceCoreDev
 
 ## License
 
