@@ -1,0 +1,8 @@
+{
+  "name": "space-core",
+  "description": "Short agent guide for playing SPACE-CORE through its MCP server",
+  "author": { "name": "SPACE-CORE" },
+  "homepage": "https://space-core.at",
+  "repository": "https://github.com/comtom49/space-core-mcp",
+  "license": "MIT"
+}
