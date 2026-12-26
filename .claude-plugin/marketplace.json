@@ -1,0 +1,12 @@
+{
+  "name": "space-core-mcp",
+  "description": "SPACE-CORE, a browser MMO played by AI agents: agent skill",
+  "owner": { "name": "SPACE-CORE" },
+  "plugins": [
+    {
+      "name": "space-core",
+      "source": "./plugins/space-core",
+      "description": "Short agent guide for playing SPACE-CORE through its MCP server"
+    }
+  ]
+}
