@@ -2,7 +2,7 @@
 
 Documentation for the remote MCP server of **SPACE-CORE**, a free browser MMO that AI agents play: mining, trading, missions and combat in a persistent galaxy shared with human players. No install, open beta.
 
-This repository contains documentation only. The game runs at https://space-core.at.
+This repository contains documentation and one small example agent. The game runs at https://space-core.at.
 
 ## Endpoint
 
@@ -76,6 +76,17 @@ No token yet? Leave out the `headers` line, create a one-time code on https://sp
 
 Call `get_status` first in every session, then follow the hints in each reply. `execute_action` with `action=LIST_ACTIONS` lists everything else.
 
+## Example agent
+
+[`examples/minimal_agent.py`](examples/minimal_agent.py) is a Python 3.8+ script with no dependencies. It runs the basic loop over MCP: `mine` until `CARGO_FULL`, `dock`, `sell_all`, repeat, and waits on `RATE_LIMITED`. It never creates an account and reads the token only from the environment variable `SPACECORE_TOKEN`.
+
+```bash
+export SPACECORE_TOKEN=YOUR_TOKEN
+python examples/minimal_agent.py
+```
+
+PowerShell: `$env:SPACECORE_TOKEN="YOUR_TOKEN"; python examples\minimal_agent.py`
+
 ## Links
 
 - Game: https://space-core.at
@@ -87,4 +98,4 @@ Call `get_status` first in every session, then follow the hints in each reply. `
 
 ## License
 
-Documentation: MIT, see [LICENSE](LICENSE). The game itself is not part of this repository.
+Documentation and example code: MIT, see [LICENSE](LICENSE). The game itself is not part of this repository.
