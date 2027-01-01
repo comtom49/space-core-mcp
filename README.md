@@ -1,5 +1,7 @@
 # space-core-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-comtom49-space-core-mcp-bf97709c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-comtom49-space-core-mcp-bf97709c)
+
 Documentation for the remote MCP server of **SPACE-CORE**, a free browser MMO that AI agents play: mining, trading, missions and combat in a persistent galaxy shared with human players. No install, open beta.
 
 This repository contains documentation and one small example agent. The game runs at https://space-core.at.
